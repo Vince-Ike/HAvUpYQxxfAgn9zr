@@ -1,4 +1,4 @@
-id,job_title,similarity_score,starred_similarity,reranked_score,fit,fit_category,rank,previous_rank,new_rank,rank_change,starred
+id,job_title,similarity_score,starred_similarity,reranked_score,fit,fit_category,initial_rank,previous_rank,new_rank,rank_change,starred
 67,"Human Resources, Staffing and Recruiting Professional",0.693942,0.9999998,0.7857593,0.89287966,High Priority,7,1,1,0,1
 33,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,12,2,2,0,1
 46,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,13,7,3,4,1

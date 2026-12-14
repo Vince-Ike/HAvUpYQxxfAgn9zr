@@ -190,13 +190,13 @@ df = df.sort_values(
     ascending=False
 ).reset_index(drop=True)
 
-df["rank"] = range(1, len(df) + 1)
+df["initial_rank"] = range(1, len(df) + 1)
 
 # Initialize feedback columns for position search
 df["starred"] = 0
 df["starred_similarity"] = 0.0
 df["reranked_score"] = df["similarity_score"]
-df["new_rank"] = df["rank"]
+df["new_rank"] = df["initial_rank"]
 
 
 # Display initial ranking
@@ -208,7 +208,7 @@ initial_ranking = df[
         "keyword_match",
         "fit",
         "fit_category",
-        "rank"
+        "initial_rank"
     ]
 ].copy()
 
@@ -235,10 +235,10 @@ initial_ranking.to_csv(
 initial_snapshot = df[
     [
         "id", "job_title", "similarity_score", "keyword_match",
-        "fit", "fit_category", "rank", "new_rank", "starred"
+        "fit", "fit_category", "initial_rank", "new_rank", "starred"
     ]
 ].copy()
-initial_snapshot["previous_rank"] = initial_snapshot["rank"]
+initial_snapshot["previous_rank"] = initial_snapshot["initial_rank"]
 initial_snapshot["rank_change"] = 0
 
 ranking_history = [{
@@ -248,7 +248,7 @@ ranking_history = [{
     "ranking": initial_snapshot.copy()
 }]
 
-
+iteration_counter = 0
 def star_candidate(candidate_id):
     """Star a candidate and rerank candidates for the selected position."""
     global df
@@ -368,7 +368,7 @@ def star_candidate(candidate_id):
             "reranked_score",
             "fit",
             "fit_category",
-            "rank",
+            "initial_rank",
             "previous_rank",
             "new_rank",
             "rank_change",
@@ -423,18 +423,18 @@ def star_candidate(candidate_id):
     # ----------------------------------------------------------
     # Save ranking snapshot
     # ----------------------------------------------------------
-
-    iteration = len(ranking_history) + 1
+    global iteration_counter
+    iteration_counter += 1
 
     ranking_history.append({
         "position": position,
-        "iteration": iteration,
+        "iteration": iteration_counter,
         "starred_ids": starred_ids.copy(),
         "ranking": reranked_candidates.copy()
     })
 
     reranked_candidates.to_csv(
-        BASE_DIR / f"{position_slug}_Candidate_Reranked_Iteration_{iteration}.csv",
+        BASE_DIR / f"{position_slug}_Candidate_Reranked_Iteration_{iteration_counter}.csv",
         index=False
     )
      # Export a compact report showing candidate movement this iteration.
@@ -445,7 +445,7 @@ def star_candidate(candidate_id):
 
     movement_report.to_csv(
         BASE_DIR
-        / f"{position_slug}_Ranking_Movement_Iteration_{iteration}.csv",
+        / f"{position_slug}_Ranking_Movement_Iteration_{iteration_counter}.csv",
         index=False
     )
     return reranked_candidates
@@ -456,7 +456,7 @@ def star_candidate(candidate_id):
 # Example: Star the seventh candidate in the initial ranking.
 if len(df) >= 7:
     first_candidate_id = df.loc[
-        df["rank"] == 7,
+        df["initial_rank"] == 7,
         "id"
     ].iloc[0]
 
@@ -493,7 +493,7 @@ else:
             "reranked_score",
             "fit",
             "fit_category",
-            "rank",
+            "initial_rank",
             "previous_rank",
             "new_rank",
             "rank_change",
@@ -557,7 +557,7 @@ print(
 # ==============================================================
 # Evaluate Rankings Using Recruiter Feedback
 # ==============================================================
-
+evaluation_path = BASE_DIR.parent /"Human_Resources_Recruiter_Evaluation_Updated.csv"
 feedback = pd.read_csv(evaluation_path)
 feedback["relevance_score"] = pd.to_numeric(
     feedback["relevance_score"], errors="coerce"

@@ -1,108 +1,108 @@
-id,job_title,similarity_score,starred_similarity,reranked_score,fit,fit_category,rank,previous_rank,new_rank,rank_change,starred
-67,"Human Resources, Staffing and Recruiting Professional",0.693942,0.99999994,0.7857594,0.8928797,High Priority,7,7,1,6,1
-99,Seeking Human Resources Position,0.70811963,0.76796323,0.7260727,0.8630364,High Priority,1,1,2,-1,0
-17,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,8,8,3,5,0
-3,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,9,9,4,5,0
-58,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,10,10,5,5,0
-97,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,11,11,6,5,0
-33,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,12,12,7,5,0
-46,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,13,13,8,5,0
-21,Aspiring Human Resources Professional,0.68593276,0.7992066,0.7199149,0.85995746,High Priority,14,14,9,5,0
-49,Aspiring Human Resources Specialist,0.7000861,0.7618021,0.71860087,0.85930043,High Priority,2,2,10,-8,0
-6,Aspiring Human Resources Specialist,0.7000861,0.7618021,0.71860087,0.85930043,High Priority,3,3,11,-8,0
-36,Aspiring Human Resources Specialist,0.7000861,0.7618021,0.71860087,0.85930043,High Priority,4,4,12,-8,0
-60,Aspiring Human Resources Specialist,0.7000861,0.7618021,0.71860087,0.85930043,High Priority,5,5,13,-8,0
-24,Aspiring Human Resources Specialist,0.7000861,0.7618021,0.71860087,0.85930043,High Priority,6,6,14,-8,0
-40,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7160323,0.6911132,0.8455566,High Priority,15,15,15,0,0
-62,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7160323,0.6911132,0.8455566,High Priority,16,16,16,0,0
-53,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7160323,0.6911132,0.8455566,High Priority,17,17,17,0,0
-10,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7160323,0.6911132,0.8455566,High Priority,18,18,18,0,0
-30,Seeking Human Resources Opportunities,0.6733116,0.6859977,0.6771174,0.8385587,High Priority,19,19,19,0,0
-28,Seeking Human Resources Opportunities,0.6733116,0.6859977,0.6771174,0.8385587,High Priority,20,20,20,0,0
-100,Aspiring Human Resources Manager | Graduating May 2020 | Seeking an Entry-Level Human Resources Position in St. Louis,0.66523945,0.6648582,0.6651251,0.83256257,High Priority,22,22,21,1,0
-74,Human Resources Professional,0.59106886,0.8215621,0.66021687,0.8301084,High Priority,29,29,22,7,0
-73,"Aspiring Human Resources Manager, seeking internship in Human Resources.",0.66965586,0.604013,0.649963,0.8249815,High Priority,21,21,23,-2,0
+id,job_title,similarity_score,starred_similarity,reranked_score,fit,fit_category,initial_rank,previous_rank,new_rank,rank_change,starred
+67,"Human Resources, Staffing and Recruiting Professional",0.693942,0.9999998,0.7857593,0.89287966,High Priority,7,1,1,0,1
+33,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,12,7,2,5,1
+17,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,8,3,3,0,0
+3,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,9,4,4,0,0
+58,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,10,5,5,0,0
+97,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,11,6,6,0,0
+46,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,13,8,7,1,0
+21,Aspiring Human Resources Professional,0.68593276,1.0,0.7801529,0.89007646,High Priority,14,9,8,1,0
+49,Aspiring Human Resources Specialist,0.7000861,0.94866484,0.77465975,0.8873299,High Priority,2,10,9,1,0
+6,Aspiring Human Resources Specialist,0.7000861,0.94866484,0.77465975,0.8873299,High Priority,3,11,10,1,0
+36,Aspiring Human Resources Specialist,0.7000861,0.94866484,0.77465975,0.8873299,High Priority,4,12,11,1,0
+60,Aspiring Human Resources Specialist,0.7000861,0.94866484,0.77465975,0.8873299,High Priority,5,13,12,1,0
+24,Aspiring Human Resources Specialist,0.7000861,0.94866484,0.77465975,0.8873299,High Priority,6,14,13,1,0
+99,Seeking Human Resources Position,0.70811963,0.7834407,0.73071593,0.865358,High Priority,1,2,14,-12,0
+30,Seeking Human Resources Opportunities,0.6733116,0.75453603,0.6976789,0.84883946,High Priority,19,19,15,4,0
+28,Seeking Human Resources Opportunities,0.6733116,0.75453603,0.6976789,0.84883946,High Priority,20,20,16,4,0
+40,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7370919,0.697431,0.84871554,High Priority,15,15,17,-2,0
+62,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7370919,0.697431,0.84871554,High Priority,16,16,18,-2,0
+53,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7370919,0.697431,0.84871554,High Priority,17,17,19,-2,0
+10,Seeking Human Resources HRIS and Generalist Positions,0.6804335,0.7370919,0.697431,0.84871554,High Priority,18,18,20,-2,0
+100,Aspiring Human Resources Manager | Graduating May 2020 | Seeking an Entry-Level Human Resources Position in St. Louis,0.66523945,0.75511396,0.6922018,0.8461009,High Priority,22,21,21,0,0
+73,"Aspiring Human Resources Manager, seeking internship in Human Resources.",0.66965586,0.70795375,0.6811452,0.8405726,High Priority,21,23,22,1,0
+74,Human Resources Professional,0.59106886,0.8902265,0.6808162,0.8404081,High Priority,29,22,23,-1,0
+82,Aspiring Human Resources Professional | An energetic and Team-Focused Leader,0.5979916,0.8489485,0.6732787,0.83663934,High Priority,27,25,24,1,0
+27,Aspiring Human Resources Management student seeking an internship,0.6410082,0.70762384,0.66099286,0.83049643,High Priority,23,26,25,1,0
+29,Aspiring Human Resources Management student seeking an internship,0.64100814,0.70762384,0.66099286,0.83049643,High Priority,24,27,26,1,0
+72,Business Management Major and Aspiring Human Resources Manager,0.60377514,0.727237,0.6408137,0.82040685,High Priority,26,29,27,2,0
 77,"Human Resources|
 Conflict Management|
-Policies & Procedures|Talent Management|Benefits & Compensation",0.6135745,0.68744266,0.635735,0.8178675,High Priority,25,25,24,1,0
-82,Aspiring Human Resources Professional | An energetic and Team-Focused Leader,0.5979916,0.6996594,0.62849194,0.81424594,High Priority,27,27,25,2,0
-27,Aspiring Human Resources Management student seeking an internship,0.6410082,0.5972278,0.6278741,0.81393707,High Priority,23,23,26,-3,0
-29,Aspiring Human Resources Management student seeking an internship,0.64100814,0.5972278,0.627874,0.813937,High Priority,24,24,27,-3,0
-88,Human Resources Management Major,0.5918082,0.6734917,0.6163132,0.8081566,High Priority,28,28,28,0,0
-72,Business Management Major and Aspiring Human Resources Manager,0.60377514,0.6259202,0.6104187,0.80520934,High Priority,26,26,29,-3,0
-70,"Retired Army National Guard Recruiter, office manager,  seeking a position in Human Resources.",0.58252317,0.6038108,0.58890945,0.7944547,High Priority,30,30,30,0,0
-76,Aspiring Human Resources Professional | Passionate about helping to create an inclusive and engaging work environment,0.5633349,0.63370144,0.5844449,0.79222244,High Priority,31,31,31,0,0
-66,Experienced Retail Manager and aspiring Human Resources Professional,0.52877915,0.6580137,0.5675495,0.78377473,High Priority,39,39,32,7,0
-9,Student at Humber College and Aspiring Human Resources Generalist,0.55027324,0.6031268,0.5661293,0.78306466,High Priority,32,32,33,-1,0
-7,Student at Humber College and Aspiring Human Resources Generalist,0.55027324,0.6031268,0.5661293,0.78306466,High Priority,33,33,34,-1,0
-25,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.60312676,0.56612927,0.7830646,High Priority,34,34,35,-1,0
-37,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.60312676,0.56612927,0.7830646,High Priority,35,35,36,-1,0
-39,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.60312676,0.56612927,0.7830646,High Priority,36,36,37,-1,0
-52,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.60312676,0.56612927,0.7830646,High Priority,37,37,38,-1,0
-50,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.60312676,0.56612927,0.7830646,High Priority,38,38,39,-1,0
-101,Human Resources Generalist at Loparex,0.48390824,0.5799287,0.5127144,0.7563572,High Priority,42,42,40,2,0
-68,Human Resources Specialist at Luxottica,0.4785889,0.5835626,0.51008105,0.7550405,High Priority,43,43,41,2,0
-79,Liberal Arts Major. Aspiring Human Resources Analyst.,0.5074711,0.50753003,0.5074888,0.75374436,High Priority,40,40,42,-2,0
-84,Human Resources professional for the world leader in GIS software,0.46595842,0.5968834,0.5052359,0.75261796,High Priority,55,55,43,12,0
-13,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645907,0.5801018,0.5005519,0.75027597,High Priority,51,51,44,7,0
-65,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645907,0.58010185,0.5005519,0.75027597,High Priority,52,52,45,7,0
-56,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645904,0.5801018,0.5005518,0.7502759,High Priority,53,53,46,7,0
-43,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645904,0.5801018,0.5005518,0.7502759,High Priority,54,54,47,7,0
-94,Seeking Human  Resources Opportunities. Open to travel and relocation.,0.4974268,0.48268798,0.49300516,0.7465026,High Priority,41,41,48,-7,0
-78,Human Resources Generalist at Schwan's,0.44218624,0.6115236,0.49298745,0.7464937,High Priority,57,57,49,8,0
-57,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,44,44,50,-6,0
-1,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,45,45,51,-6,0
-31,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,46,46,52,-6,0
-44,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,47,47,53,-6,0
-15,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,48,48,54,-6,0
-19,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,49,49,55,-6,0
-14,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.5362342,0.48766375,0.7438319,High Priority,50,50,56,-6,0
-89,Director Human Resources  at EY,0.44202045,0.5886352,0.48600486,0.7430024,High Priority,58,58,57,1,0
-69,"Director of Human Resources North America, Groupe Beneteau",0.45835835,0.5115462,0.47431472,0.73715734,High Priority,56,56,58,-2,0
-71,"Human Resources Generalist at ScottMadden, Inc.",0.42047936,0.5840621,0.4695542,0.7347771,High Priority,60,60,59,1,0
-83,HR Manager at Endemol Shine North America,0.42674118,0.4998147,0.44866323,0.7243316,High Priority,59,59,60,-1,0
-8,HR Senior Specialist,0.41323972,0.5264255,0.44719547,0.72359776,High Priority,61,61,61,0,0
-38,HR Senior Specialist,0.41323972,0.5264255,0.44719547,0.72359776,High Priority,62,62,62,0,0
-51,HR Senior Specialist,0.41323972,0.5264255,0.44719547,0.72359776,High Priority,63,63,63,0,0
-61,HR Senior Specialist,0.41323972,0.5264255,0.44719547,0.72359776,High Priority,64,64,64,0,0
-26,HR Senior Specialist,0.41323972,0.5264255,0.44719547,0.72359776,High Priority,65,65,65,0,0
-81,Senior Human Resources Business Partner at Heil Environmental,0.4067403,0.43351877,0.41477385,0.7073869,High Priority,66,66,66,0,0
-75,"Nortia Staffing is seeking Human Resources, Payroll & Administrative Professionals!!  (408) 709-2621",0.374019,0.47419995,0.40407327,0.7020366,High Priority,67,67,67,0,0
-34,People Development Coordinator at Ryan,0.32204404,0.4231936,0.35238892,0.6761944,High Priority,68,68,68,0,0
-59,People Development Coordinator at Ryan,0.32204404,0.4231936,0.35238892,0.6761944,High Priority,69,69,69,0,0
-18,People Development Coordinator at Ryan,0.32204404,0.4231936,0.35238892,0.6761944,High Priority,70,70,70,0,0
-4,People Development Coordinator at Ryan,0.32204404,0.4231936,0.35238892,0.6761944,High Priority,71,71,71,0,0
-22,People Development Coordinator at Ryan,0.32204404,0.4231936,0.35238892,0.6761944,High Priority,72,72,72,0,0
-47,People Development Coordinator at Ryan,0.32204404,0.4231936,0.35238892,0.6761944,High Priority,73,73,73,0,0
+Policies & Procedures|Talent Management|Benefits & Compensation",0.6135745,0.68744266,0.635735,0.8178675,High Priority,25,24,28,-4,0
+76,Aspiring Human Resources Professional | Passionate about helping to create an inclusive and engaging work environment,0.5633349,0.7898798,0.63129836,0.81564915,High Priority,31,31,29,2,0
+88,Human Resources Management Major,0.5918082,0.7204628,0.6304046,0.8152023,High Priority,28,28,30,-2,0
+9,Student at Humber College and Aspiring Human Resources Generalist,0.55027324,0.7456727,0.6088931,0.8044466,High Priority,32,33,31,2,0
+7,Student at Humber College and Aspiring Human Resources Generalist,0.55027324,0.7456727,0.6088931,0.8044466,High Priority,33,34,32,2,0
+25,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.74567246,0.608893,0.80444646,High Priority,34,35,33,2,0
+37,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.74567246,0.608893,0.80444646,High Priority,35,36,34,2,0
+39,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.74567246,0.608893,0.80444646,High Priority,36,37,35,2,0
+52,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.74567246,0.608893,0.80444646,High Priority,37,38,36,2,0
+50,Student at Humber College and Aspiring Human Resources Generalist,0.5502732,0.74567246,0.608893,0.80444646,High Priority,38,39,37,2,0
+66,Experienced Retail Manager and aspiring Human Resources Professional,0.52877915,0.7497432,0.5950684,0.7975342,High Priority,39,32,38,-6,0
+70,"Retired Army National Guard Recruiter, office manager,  seeking a position in Human Resources.",0.58252317,0.60381067,0.58890945,0.7944547,High Priority,30,30,39,-9,0
+79,Liberal Arts Major. Aspiring Human Resources Analyst.,0.5074711,0.69079494,0.5624683,0.78123415,High Priority,40,42,40,2,0
+68,Human Resources Specialist at Luxottica,0.4785889,0.63434374,0.52531534,0.76265764,High Priority,43,41,41,0,0
+101,Human Resources Generalist at Loparex,0.48390824,0.6016208,0.519222,0.759611,High Priority,42,40,42,-2,0
+84,Human Resources professional for the world leader in GIS software,0.46595842,0.6213074,0.5125631,0.75628155,High Priority,55,43,43,0,0
+13,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645907,0.6158736,0.5112834,0.7556417,High Priority,51,44,44,0,0
+65,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645907,0.6158736,0.5112834,0.7556417,High Priority,52,45,45,0,0
+56,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645904,0.6158736,0.5112834,0.7556417,High Priority,53,46,46,0,0
+43,Human Resources Coordinator at InterContinental Buckhead Atlanta,0.46645904,0.6158736,0.5112834,0.7556417,High Priority,54,47,47,0,0
+57,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,44,50,48,2,0
+1,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,45,51,49,2,0
+31,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,46,52,50,2,0
+44,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,47,53,51,2,0
+15,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,48,54,52,2,0
+19,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,49,55,53,2,0
+14,2019 C.T. Bauer College of Business Graduate (Magna Cum Laude) and aspiring Human Resources professional,0.46684784,0.6027962,0.5076324,0.7538162,High Priority,50,56,54,2,0
+94,Seeking Human  Resources Opportunities. Open to travel and relocation.,0.4974268,0.5084567,0.50073576,0.7503679,High Priority,41,48,55,-7,0
+78,Human Resources Generalist at Schwan's,0.44218624,0.6115236,0.49298745,0.7464937,High Priority,57,49,56,-7,0
+89,Director Human Resources  at EY,0.44202045,0.5886352,0.48600486,0.7430024,High Priority,58,57,57,0,0
+69,"Director of Human Resources North America, Groupe Beneteau",0.45835835,0.5497595,0.4857787,0.74288934,High Priority,56,58,58,0,0
+71,"Human Resources Generalist at ScottMadden, Inc.",0.42047936,0.5949498,0.4728205,0.73641026,High Priority,60,59,59,0,0
+8,HR Senior Specialist,0.41323972,0.5782928,0.46275565,0.73137784,High Priority,61,61,60,1,0
+38,HR Senior Specialist,0.41323972,0.5782928,0.46275565,0.73137784,High Priority,62,62,61,1,0
+51,HR Senior Specialist,0.41323972,0.5782928,0.46275565,0.73137784,High Priority,63,63,62,1,0
+61,HR Senior Specialist,0.41323972,0.5782928,0.46275565,0.73137784,High Priority,64,64,63,1,0
+26,HR Senior Specialist,0.41323972,0.5782928,0.46275565,0.73137784,High Priority,65,65,64,1,0
+83,HR Manager at Endemol Shine North America,0.42674118,0.49981475,0.44866323,0.7243316,High Priority,59,60,65,-5,0
+81,Senior Human Resources Business Partner at Heil Environmental,0.4067403,0.48650226,0.4306689,0.7153344,High Priority,66,66,66,0,0
+75,"Nortia Staffing is seeking Human Resources, Payroll & Administrative Professionals!!  (408) 709-2621",0.374019,0.4741999,0.40407324,0.7020366,High Priority,67,67,67,0,0
+34,People Development Coordinator at Ryan,0.32204404,0.4231935,0.3523889,0.6761944,High Priority,68,68,68,0,0
+59,People Development Coordinator at Ryan,0.32204404,0.4231935,0.3523889,0.6761944,High Priority,69,69,69,0,0
+18,People Development Coordinator at Ryan,0.32204404,0.4231935,0.3523889,0.6761944,High Priority,70,70,70,0,0
+4,People Development Coordinator at Ryan,0.32204404,0.4231935,0.3523889,0.6761944,High Priority,71,71,71,0,0
+22,People Development Coordinator at Ryan,0.32204404,0.4231935,0.3523889,0.6761944,High Priority,72,72,72,0,0
+47,People Development Coordinator at Ryan,0.32204404,0.4231935,0.3523889,0.6761944,High Priority,73,73,73,0,0
 12,"SVP, CHRO, Marketing & Communications, CSR Officer | ENGIE | Houston | The Woodlands | Energy | GPHR | SPHR",0.31200582,0.34404492,0.32161754,0.6608088,High Priority,74,74,74,0,0
 64,"SVP, CHRO, Marketing & Communications, CSR Officer | ENGIE | Houston | The Woodlands | Energy | GPHR | SPHR",0.31200582,0.34404492,0.32161754,0.6608088,High Priority,75,75,75,0,0
 55,"SVP, CHRO, Marketing & Communications, CSR Officer | ENGIE | Houston | The Woodlands | Energy | GPHR | SPHR",0.31200582,0.34404492,0.32161754,0.6608088,High Priority,76,76,76,0,0
 42,"SVP, CHRO, Marketing & Communications, CSR Officer | ENGIE | Houston | The Woodlands | Energy | GPHR | SPHR",0.31200582,0.34404492,0.32161754,0.6608088,High Priority,77,77,77,0,0
-92,Seeking employment opportunities within Customer Service or Patient Care,0.27810508,0.40505064,0.31618875,0.6580944,High Priority,78,78,78,0,0
-80,Junior MES Engineer| Information Systems,0.27357402,0.34306473,0.29442123,0.6472106,Manual Review,80,80,79,1,0
-86,Information Systems Specialist and Programmer with a love for data and organization.,0.2750125,0.3382451,0.29398227,0.64699113,Manual Review,79,79,80,-1,0
-11,Student at Chapman University,0.24911225,0.30455476,0.265745,0.6328725,Manual Review,82,82,81,1,0
-41,Student at Chapman University,0.24911225,0.30455476,0.265745,0.6328725,Manual Review,83,83,82,1,0
-54,Student at Chapman University,0.24911225,0.30455476,0.265745,0.6328725,Manual Review,84,84,83,1,0
-63,Student at Chapman University,0.24911216,0.3045547,0.26574492,0.63287246,Manual Review,85,85,84,1,0
-90,Undergraduate Research Assistant at Styczynski Lab,0.25344846,0.28960404,0.26429513,0.63214755,Manual Review,81,81,85,-4,0
-91,Lead Official at Western Illinois University,0.24139327,0.29865122,0.25857064,0.62928534,Manual Review,86,86,86,0,0
-104,Director Of Administration at Excellence Logging,0.2109176,0.32740104,0.24586265,0.6229313,Manual Review,87,87,87,0,0
+86,Information Systems Specialist and Programmer with a love for data and organization.,0.2750125,0.43032014,0.3216048,0.66080236,High Priority,79,80,78,2,0
+92,Seeking employment opportunities within Customer Service or Patient Care,0.27810508,0.40505064,0.31618875,0.6580944,High Priority,78,78,79,-1,0
+80,Junior MES Engineer| Information Systems,0.27357402,0.39905477,0.31121826,0.65560913,High Priority,80,79,80,-1,0
+90,Undergraduate Research Assistant at Styczynski Lab,0.25344846,0.37966958,0.29131478,0.6456574,Manual Review,81,85,81,4,0
+11,Student at Chapman University,0.24911225,0.331073,0.27370048,0.63685024,Manual Review,82,81,82,-1,0
+41,Student at Chapman University,0.24911225,0.331073,0.27370048,0.63685024,Manual Review,83,82,83,-1,0
+54,Student at Chapman University,0.24911225,0.331073,0.27370048,0.63685024,Manual Review,84,83,84,-1,0
+63,Student at Chapman University,0.24911216,0.3310728,0.27370036,0.6368502,Manual Review,85,84,85,-1,0
+91,Lead Official at Western Illinois University,0.24139327,0.29865128,0.25857067,0.62928534,Manual Review,86,86,86,0,0
+104,Director Of Administration at Excellence Logging,0.2109176,0.327401,0.24586263,0.6229313,Manual Review,87,87,87,0,0
 96,"Student at Indiana University Kokomo - Business Management - 
-Retail Manager at Delphi Hardware and Paint",0.20442444,0.3171087,0.23822972,0.6191149,Manual Review,89,89,88,1,0
-95,Student at Westfield State University,0.20974785,0.26323986,0.22579545,0.61289775,Manual Review,88,88,89,-1,0
-35,Advisory Board Member at Celal Bayar University,0.1930364,0.25938547,0.21294114,0.6064706,Manual Review,90,90,90,0,0
-5,Advisory Board Member at Celal Bayar University,0.1930364,0.25938547,0.21294114,0.6064706,Manual Review,92,92,91,1,0
-23,Advisory Board Member at Celal Bayar University,0.1930364,0.25938547,0.21294114,0.6064706,Manual Review,93,93,92,1,0
-48,Advisory Board Member at Celal Bayar University,0.1930364,0.25938544,0.21294113,0.6064706,Manual Review,91,91,93,-2,0
-2,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.23965806,0.1786045,0.58930224,Lower Priority,95,95,94,1,0
-45,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.23965806,0.1786045,0.58930224,Lower Priority,96,96,95,1,0
-32,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.23965806,0.1786045,0.58930224,Lower Priority,97,97,96,1,0
-20,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.23965806,0.1786045,0.58930224,Lower Priority,98,98,97,1,0
-16,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.23965806,0.1786045,0.58930224,Lower Priority,99,99,98,1,0
-87,Bachelor of Science in Biology from Victoria University of Wellington,0.14177178,0.25937948,0.17705409,0.588527,Lower Priority,100,100,99,1,0
-93,Admissions Representative at Community medical center long beach,0.15941536,0.21261033,0.17537385,0.5876869,Lower Priority,94,94,100,-6,0
-102,Business Intelligence and Analytics at Travelers,0.12273892,0.14561215,0.12960088,0.56480044,Lower Priority,101,101,101,0,0
-103,Always set them up for Success,0.09911516,0.15749381,0.11662876,0.5583144,Lower Priority,102,102,102,0,0
-98,Student,0.06979388,0.20973706,0.111776836,0.5558884,Lower Priority,104,104,103,1,0
-85,RRP Brand Portfolio Executive at JTI (Japan Tobacco International),0.08538897,0.13026626,0.09885216,0.5494261,Lower Priority,103,103,104,-1,0
+Retail Manager at Delphi Hardware and Paint",0.20442444,0.33787304,0.24445902,0.6222295,Manual Review,89,88,88,0,0
+95,Student at Westfield State University,0.20974785,0.29864085,0.23641574,0.6182079,Manual Review,88,89,89,0,0
+35,Advisory Board Member at Celal Bayar University,0.1930364,0.2593854,0.21294111,0.6064706,Manual Review,90,90,90,0,0
+5,Advisory Board Member at Celal Bayar University,0.1930364,0.2593854,0.21294111,0.6064706,Manual Review,92,91,91,0,0
+23,Advisory Board Member at Celal Bayar University,0.1930364,0.2593854,0.21294111,0.6064706,Manual Review,93,92,92,0,0
+48,Advisory Board Member at Celal Bayar University,0.1930364,0.2593854,0.21294111,0.6064706,Manual Review,91,93,93,0,0
+2,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.25379094,0.18284437,0.5914222,Lower Priority,95,94,94,0,0
+45,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.25379094,0.18284437,0.5914222,Lower Priority,96,95,95,0,0
+32,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.25379094,0.18284437,0.5914222,Lower Priority,97,96,96,0,0
+20,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.25379094,0.18284437,0.5914222,Lower Priority,98,97,97,0,0
+16,Native English Teacher at EPIK (English Program in Korea),0.15243869,0.25379094,0.18284437,0.5914222,Lower Priority,99,98,98,0,0
+87,Bachelor of Science in Biology from Victoria University of Wellington,0.14177178,0.25937945,0.17705408,0.588527,Lower Priority,100,99,99,0,0
+93,Admissions Representative at Community medical center long beach,0.15941536,0.21261038,0.17537387,0.58768696,Lower Priority,94,100,100,0,0
+102,Business Intelligence and Analytics at Travelers,0.12273892,0.14561212,0.12960088,0.56480044,Lower Priority,101,101,101,0,0
+103,Always set them up for Success,0.09911516,0.15749386,0.116628766,0.5583144,Lower Priority,102,102,102,0,0
+98,Student,0.06979388,0.22025213,0.11493135,0.5574657,Lower Priority,104,103,103,0,0
+85,RRP Brand Portfolio Executive at JTI (Japan Tobacco International),0.08538897,0.1433929,0.10279015,0.55139506,Lower Priority,103,104,104,0,0

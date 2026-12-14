@@ -1,4 +1,4 @@
-id,job_title,similarity_score,keyword_match,fit,fit_category,rank
+id,job_title,similarity_score,keyword_match,fit,fit_category,initial_rank
 99,Seeking Human Resources Position,0.70811963,1,0.8540598,High Priority,1
 49,Aspiring Human Resources Specialist,0.7000861,1,0.85004306,High Priority,2
 6,Aspiring Human Resources Specialist,0.7000861,1,0.85004306,High Priority,3
